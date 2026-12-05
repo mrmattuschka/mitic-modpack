@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "Create - 21 - v3.csv"
-hash = "5e71a465cec4f892f1b2f0b4d5a60cee8f98d8335008dcba3276bb5dba05de74"
-
-[[files]]
 file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
@@ -57,12 +53,12 @@ file = "kubejs/config/web_server.json"
 hash = "e1d38de4b9a31d448aace66ea5565c4d71a711e4615fc1f4481edb779eb6a6be"
 
 [[files]]
-file = "kubejs/server_scripts/fuck_bats.js"
-hash = "68544c38600ff8d1e876aac2bbb42a5cf33c1ff00991296306d476d2c5821351"
-
-[[files]]
 file = "kubejs/server_scripts/gunsmithing.js"
 hash = "1beea1e2a3fe16f4ae9372cf6e533f402e5736dafb0122fdd276d297c651b2a1"
+
+[[files]]
+file = "kubejs/server_scripts/no_more_bats.js"
+hash = "68544c38600ff8d1e876aac2bbb42a5cf33c1ff00991296306d476d2c5821351"
 
 [[files]]
 file = "kubejs/startup_scripts/gunsmithing.js"
@@ -581,11 +577,3 @@ metafile = true
 file = "mods/xaeros-world-map.pw.toml"
 hash = "f4ebf7318c46403da830acea69e0cce11aa8b6dcfd694711b1cf764ef42425cd"
 metafile = true
-
-[[files]]
-file = "packwiz-installer.jar"
-hash = "c9f646908d340d84773948a9a7d98bc1dae250d35e1016dc6e2b8459760b5598"
-
-[[files]]
-file = "temp/test.py"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"

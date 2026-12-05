@@ -5,4 +5,7 @@
 *.mrpack
 
 temp/
+
+# Local packwiz-installer-bootstrap binary
+packwiz-installer-bootstrap.jar
 SCRATCH.md

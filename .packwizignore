@@ -3,3 +3,8 @@
 
 # Exclude README
 README.md
+SCRATCH.md
+temp/
+.vscode/
+scripts/
+packwiz-installer-bootstrap.jar
