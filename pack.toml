@@ -1,0 +1,13 @@
+name = "mitic"
+author = "mrmattuschka"
+version = "1.3.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "881c546e78a2dacea6001325416f0c03e7e5bd95e2b901c2600a37b1070c7f72"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.233"

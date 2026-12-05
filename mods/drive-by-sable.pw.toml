@@ -1,0 +1,45 @@
+filename = 'drivebysable-r1.2.2-beta.jar'
+name = 'Drive-By-Sable'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'r1.2.2-beta'
+
+[download]
+hash = '37c878ab39571d50eee5cbbbf10b494510bc90bda938371c5ebc955b72cb8287325941bba18830078f7408349101c8ba02afda10a1a0926900945cc6477d4952'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/rrNGnYXg/versions/hGr6aXO5/drivebysable-r1.2.2-beta.jar'
+
+[update.modrinth]
+mod-id = 'rrNGnYXg'
+version = 'hGr6aXO5'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'H6bJ8Ju4'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'xZJfGh82'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'E8eHF2Yl'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'T9PomCSv'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'gu7yAYhd'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'oWaK0Q19'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'

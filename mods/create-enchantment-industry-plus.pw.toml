@@ -1,0 +1,17 @@
+filename = 'create_enchantment_industry_plus-1.1.1-1.21.1.jar'
+name = 'Create Enchantment Industry Plus'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1', '1.21.1', '1.21.2', '1.21.2', '1.21.3', '1.21.3', '1.21.4', '1.21.4', '1.21.5', '1.21.5' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.1'
+
+[download]
+hash = '18e4dc1368aac968a422aafadeed1fea9295bfefcb6672b091fc0c3368cd774c09d1b1a5af22e953cb513191c45a2d4de179f71d7755573da906e4243b56351d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/dT8lKjaP/versions/RmfCW16b/create_enchantment_industry_plus-1.1.1-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'dT8lKjaP'
+version = 'RmfCW16b'
