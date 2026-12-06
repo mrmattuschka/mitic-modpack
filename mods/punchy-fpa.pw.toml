@@ -1,0 +1,22 @@
+filename = 'punchy-2.5.2-neoforge-1.21.1.jar'
+name = 'Punchy!'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.5.2'
+
+[download]
+hash = '176ee9872a03e68a4da8c7c16fb32fc251b0b86a4596c93ade2af7cbbc6e1454ee671b06a984940c8126a7c0418f8dcab85fdfe285437dfbf23ffacc251eea56'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/8aoMKplv/versions/NDU7HRVN/punchy-2.5.2-neoforge-1.21.1.jar'
+
+[update.modrinth]
+mod-id = '8aoMKplv'
+version = 'NDU7HRVN'
+
+[option]
+optional = true
+default = false
+description = "Optional performance or visual tweak; safe to leave off."

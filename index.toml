@@ -229,10 +229,6 @@ file = "config/gravestonecurioscompat-common.toml"
 hash = "838e936412bb61dc749155cae31e3b63c60e949a08332b1f6652e8c6cf5e9ada"
 
 [[files]]
-file = "config/immediatelyfast.json"
-hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
-
-[[files]]
 file = "config/jade/server-plugin-overrides.json"
 hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
@@ -462,6 +458,11 @@ hash = "1002eefecb11679016c833e6cd2884be28f0b208977620d391a53de4fb7036ab"
 metafile = true
 
 [[files]]
+file = "mods/aeronautics-hot-air-fix.pw.toml"
+hash = "d41178f6480e54d0427aa3405fd9b32fed299ccf1c8c1a53d46fcbe332d7d7ee"
+metafile = true
+
+[[files]]
 file = "mods/amendments.pw.toml"
 hash = "04caab7a24fd896c96868cfab56a6af7b0019129ee9e2e743125a5fe228374af"
 metafile = true
@@ -497,6 +498,16 @@ hash = "ab5f7584b5da5f7d4121e657cfe9cebf53f70c3a8e53b9f8da5f16bb007cfb43"
 metafile = true
 
 [[files]]
+file = "mods/blur-plus.pw.toml"
+hash = "6bfdc7ed22e3e02808c3571e2f4352b1fcefc9d63a116fd41bff70ad50a98b87"
+metafile = true
+
+[[files]]
+file = "mods/c2me-neoforge.pw.toml"
+hash = "f64da4fd917ee8f96b6433573cc7666729bc8c468aa18d80f12c7a8b77e67735"
+metafile = true
+
+[[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "1f4bc9ba6097b5d6f1666010ae1e0e93dcbdf0e60771651391a8a4d8b5e1eb8b"
 metafile = true
@@ -517,8 +528,33 @@ hash = "0f7cd92dac7ba017209f3c640919558c211e24ed76e428d2828f7e604603e9e1"
 metafile = true
 
 [[files]]
+file = "mods/colorwheel-patcher.pw.toml"
+hash = "c021954a68cb74f59e3d620d12491b7e680e3b48d830013eebd3a5f199b87009"
+metafile = true
+
+[[files]]
+file = "mods/colorwheel.pw.toml"
+hash = "fa5b5f450be29170a185795b20f9c1410b74e5cd986ad8d5accfe5a780410fa9"
+metafile = true
+
+[[files]]
+file = "mods/connector.pw.toml"
+hash = "585e633c4b4f85b21d6f2b0ab1970ae7983fe2dc18dd6c20989d2afc70fb961b"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "82dbec85d5382bf7b1dbbb8fe322ec7650da776fa90d76996c100ae0ec0ee3f5"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "b7092813d0e9aa50b1ef2d398cb5a2948610c9241a3d21c63518f5cbdf52d148"
+metafile = true
+
+[[files]]
+file = "mods/cool-rain-reforged.pw.toml"
+hash = "982ef5f70e3d7303a0b5fc58efe648ffaad20da3375bff6a48af5a4c828b2dcc"
 metafile = true
 
 [[files]]
@@ -702,8 +738,23 @@ hash = "54588a6b7f6a9ea789f683c9f351d9dbe50d0363a6e24f8539b71d2bb0a63955"
 metafile = true
 
 [[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "25c649e0e1a83bc72572ce11f296f31fd8e15e9ac851e3ea78a0f5e9c861fbe0"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "046e7a431340b387dcf11a380a4543bbb18710fe628ad824abe22d40ab50b79e"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "e50d4bdab549b587cde9164dfb90fe9c562a15787f9310d6907d838eabcab3fd"
+metafile = true
+
+[[files]]
+file = "mods/euphoria-patches.pw.toml"
+hash = "87e488fab3ba0ec145c3c44b0b4ba74d5497123c42b75f37ea4906afb231973f"
 metafile = true
 
 [[files]]
@@ -727,6 +778,11 @@ hash = "ee283d69b5846fc59ea45b7f632809d1405313e83708e600a08ebc1c7267962d"
 metafile = true
 
 [[files]]
+file = "mods/forgified-fabric-api.pw.toml"
+hash = "1d2d1b3104dcaf0a657be75f892a3192c5b108ce39772b1ccb6bbf0c95ae2cfa"
+metafile = true
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "558bd817a4e53cfcc38e1f5e8517789c23ce305fc1b181deb3dc103b06a02d10"
 metafile = true
@@ -744,6 +800,11 @@ metafile = true
 [[files]]
 file = "mods/inventory-profiles-next.pw.toml"
 hash = "8fb524cf50a80ca5eb0c160055f21e9f78b633f0c2ac1f8548eba6710467ecd5"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "e199429d29d26f21088d6ecf6b05de57bd871259d06dcc000aeddba9f0cf68e2"
 metafile = true
 
 [[files]]
@@ -802,6 +863,11 @@ hash = "36840c791a19b184771def7862b1512ffa03ea95c492b721b72fd7252a0363c5"
 metafile = true
 
 [[files]]
+file = "mods/midnightlib.pw.toml"
+hash = "c22dc4f3e6c096a32b271761bf911e0dc9e7970eb81093283754a2609b527597"
+metafile = true
+
+[[files]]
 file = "mods/moonlight.pw.toml"
 hash = "542bd3b7ee8849f5ce0de023acfd62a8137092e525874052ca15851a34b702e5"
 metafile = true
@@ -847,6 +913,16 @@ hash = "36f82b30965ec32292ce3e8e8695d1f836d42634c138213f9a2cd01f96adcf99"
 metafile = true
 
 [[files]]
+file = "mods/polytone.pw.toml"
+hash = "d7c599e713c24fa6bd551376a753605019cba87d65390706b5ef149c7d16e492"
+metafile = true
+
+[[files]]
+file = "mods/punchy-fpa.pw.toml"
+hash = "5ab2c0e711d8477ae02537ac146503757185fc0f89c69eaefe62545bebb1d6ee"
+metafile = true
+
+[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "8a62de83b5da41f5ec0ad094a5906e712e9abc236515f80d21109fbf7f8f8c7e"
 metafile = true
@@ -859,6 +935,11 @@ metafile = true
 [[files]]
 file = "mods/rightclickharvest.pw.toml"
 hash = "0f454bdfc609b27deb7439001091428c0a5cb12a658624b5082e57ead85fabec"
+metafile = true
+
+[[files]]
+file = "mods/sable-cool-rain.pw.toml"
+hash = "ce351c5faba99cbdaa672d382b69c7737dd359fbb52f6b378095887698f861bd"
 metafile = true
 
 [[files]]
@@ -887,8 +968,13 @@ hash = "04510f5a89914b12ddb071b23f618338decd844bb57c4e4532b2fbe936831d68"
 metafile = true
 
 [[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "7a53511726dae3ae3abd8206b12d032704c2f8a26b3c65af8b2af813e3e70f79"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
-hash = "9fdf8697ce65316474bf66d6b6300e985f16772dec01adf1aa3a9905c14e9e5e"
+hash = "2190d665f1e8f82bf3d518e669f7eccaa45ef4e03060978a08d50cf62576f84e"
 metafile = true
 
 [[files]]
@@ -899,6 +985,16 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
 hash = "32fca8129b6a024f73e97d62171b393df107c572a4a027289a3bcc2632dfe63f"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "386601839c9965a425f001fed821e879452e564c97f428db9b10cb0825571774"
+metafile = true
+
+[[files]]
+file = "mods/ssrd.pw.toml"
+hash = "88a8b3a919d85449e6a24d90281368dfc2c960dc665d51d49e2112eeecd31cb0"
 metafile = true
 
 [[files]]
