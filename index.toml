@@ -568,6 +568,11 @@ hash = "bd1a8ae0e3b2194bf4d7ae88ce5b45ef953d05aebe8bc9268779db4f53295600"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-physics-gantry.pw.toml"
+hash = "6f321d89a8a74792f812b0b5ee3fff940988ba0d922d49ec31abfd59b737575d"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics.pw.toml"
 hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
 metafile = true
@@ -588,6 +593,11 @@ hash = "3752b1dcdfebbb1e79c97c847095153155d64636576a9c0ac11ffa6506c62922"
 metafile = true
 
 [[files]]
+file = "mods/create-circuit-board.pw.toml"
+hash = "796df2ff8563a3a30700d5ec2b4256cc613c89bfad6a41c99adab87464b94d6f"
+metafile = true
+
+[[files]]
 file = "mods/create-connected.pw.toml"
 hash = "9a8d8543f796a15a67f2e03acb9395cda6eadfe6d6a69a0e5cf479c60b3245ff"
 metafile = true
@@ -595,6 +605,11 @@ metafile = true
 [[files]]
 file = "mods/create-deco.pw.toml"
 hash = "3d026013e35804b7866fffb9240d03d7e0ca749a5dc3c38ce2693b2c4448ecac"
+metafile = true
+
+[[files]]
+file = "mods/create-despawn.pw.toml"
+hash = "69bc9e0dd3ec649ca2795e1835ffbbe70c93f8a20f3482cce3fc1e771dff4586"
 metafile = true
 
 [[files]]
@@ -798,6 +813,11 @@ hash = "8453a3b688360367868e7f5c7e641c1aa06d2967adfb88bc7cb8187c46e2179f"
 metafile = true
 
 [[files]]
+file = "mods/hots-aerostuff.pw.toml"
+hash = "a7e9187482cf225fbdb3769e860989040d41508106c4672c49439ed4f0d94af1"
+metafile = true
+
+[[files]]
 file = "mods/inventory-profiles-next.pw.toml"
 hash = "8fb524cf50a80ca5eb0c160055f21e9f78b633f0c2ac1f8548eba6710467ecd5"
 metafile = true
@@ -860,6 +880,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
+metafile = true
+
+[[files]]
+file = "mods/loconautics.pw.toml"
+hash = "310b6b4073500a52c4f5162d6808b8e3153b1d48de665782e7adfedc88985e9b"
 metafile = true
 
 [[files]]
