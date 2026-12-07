@@ -1,25 +1,13 @@
-filename = 'create-gunsmithing-1.21.1-1.4.6.jar'
-name = 'Create: Gunsmithing'
-side = 'both'
-x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '1.4.6'
+name = "Create: Gunsmithing"
+filename = "create-gunsmithing-1.21.1-1.4.9.jar"
+side = "both"
 
 [download]
-hash = '0834fbdb9dbaf6baf4c15eca0f18f09c4cabbecbfc47a04b2d4da8867a547bb075234f7eea40ac41fb4e6d79ca555af298edc76c0fd821cf21897934039eedcc'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/7KCNsGPM/versions/1w2BHZY6/create-gunsmithing-1.21.1-1.4.6.jar'
+url = "https://cdn.modrinth.com/data/7KCNsGPM/versions/AmBZCjMo/create-gunsmithing-1.21.1-1.4.9.jar"
+hash-format = "sha512"
+hash = "599e072de61ee1c0dc70da087b493948cb58752c50b511a130dde7c5e13fd88c9816de0aa06e08e56b0d020a9d3975d07a39c151756176e38c27ecea46ffbd28"
 
+[update]
 [update.modrinth]
-mod-id = '7KCNsGPM'
-version = '1w2BHZY6'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'LNytGWDc'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '5m2kV8xK'
-type = 'REQUIRED'
+mod-id = "7KCNsGPM"
+version = "AmBZCjMo"

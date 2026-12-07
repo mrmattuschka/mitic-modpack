@@ -1,17 +1,13 @@
-filename = 'create-integrated-farming-1.2.2.jar'
-name = 'Create: Integrated Farming'
-side = 'both'
-x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21.1', '1.21.1' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '1.2.2'
+name = "Create: Integrated Farming"
+filename = "create-integrated-farming-1.4.4.jar"
+side = "both"
 
 [download]
-hash = 'eb1c1d314e6651dea81d3433b16160034c71ab218328c086bc844febbb23524f09495a6e489c8834889d46ba264cca26283c0ab82a389af3e3659c031275fd69'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/9k1pAsfR/versions/DKe4Owf4/create-integrated-farming-1.2.2.jar'
+url = "https://cdn.modrinth.com/data/9k1pAsfR/versions/3WTN4xaW/create-integrated-farming-1.4.4.jar"
+hash-format = "sha512"
+hash = "0c3dc2f79cb6f8f10c0b2eaf8dda384db4b22d775d7bdc8d9a18397dfa462f342e01e97972d3ba87de12771926f1f78709116da95d7321c94f321cd989a10546"
 
+[update]
 [update.modrinth]
-mod-id = '9k1pAsfR'
-version = 'DKe4Owf4'
+mod-id = "9k1pAsfR"
+version = "3WTN4xaW"

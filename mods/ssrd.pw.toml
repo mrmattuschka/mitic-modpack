@@ -1,38 +1,17 @@
-filename = 'SSRD-1.8.7-1.21.1.jar'
-name = 'Separate Sable Render Distance'
-side = 'client'
-x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '1.8.7'
+name = "Separate Sable Render Distance"
+filename = "SSRD-2.1.1-beta-1.21.1.jar"
+side = "client"
 
 [download]
-hash = 'fb09bb6799f2f9d8b051bc87920a49ee68319c358d0d23be5beaea444542be8336a52f71b57f81e8871df274fe2e1310121b90a3aded615421e84bcd6dfbae47'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/fJ183v3D/versions/iZflRKdV/SSRD-1.8.7-1.21.1.jar'
+url = "https://cdn.modrinth.com/data/fJ183v3D/versions/1yrCelAs/SSRD-2.1.1-beta-1.21.1.jar"
+hash-format = "sha512"
+hash = "0858d3c59ab45c3ae388b0c9be4de38558f0541553d1c0bd7df2686eec4bf7d7f8b77bc20e38dce567c1c3ea25602ca78d0719c500606762adb1a39c6c088450"
 
+[update]
 [update.modrinth]
-mod-id = 'fJ183v3D'
-version = 'iZflRKdV'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'T9PomCSv'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'fxxUqruK'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'uCdwusMi'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'AANobbMI'
-type = 'REQUIRED'
+mod-id = "fJ183v3D"
+version = "1yrCelAs"
 
 [option]
 optional = true
-default = false
 description = "Optional performance or visual tweak; safe to leave off."

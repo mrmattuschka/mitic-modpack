@@ -1,18 +1,13 @@
-filename = 'moonlight-neoforge-1.21.1-3.0.18.jar'
-name = 'Moonlight Lib'
-side = 'both'
-x-prismlauncher-dependencies = []
-x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.21.1-3.0.18'
+name = "Moonlight Lib"
+filename = "moonlight-1.21.1-3.9.3-neoforge.jar"
+side = "both"
 
 [download]
-hash = '71b63fc8df5206d476decb1a5523db84e427c07be76fce8c0fd40dfd5955ea2090a6e4576fadb10f059153c33556bf5238cdad8626bc5b76f4950107072dccef'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/twkfQtEc/versions/CO2fjXOk/moonlight-neoforge-1.21.1-3.0.18.jar'
+url = "https://cdn.modrinth.com/data/twkfQtEc/versions/QApXKOnl/moonlight-1.21.1-3.9.3-neoforge.jar"
+hash-format = "sha512"
+hash = "913510c30b29ebde574e87ebfd8a280b60458c108d4d79498cddf96797585c53b664cdf39f70c9d97054c51f5401fed57afba1fde376e8cc5c568303713e8187"
 
+[update]
 [update.modrinth]
-mod-id = 'twkfQtEc'
-version = 'CO2fjXOk'
+mod-id = "twkfQtEc"
+version = "QApXKOnl"
